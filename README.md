@@ -2,7 +2,7 @@
 
 An **unofficial, offline PDF study copy** of *hecto: Build Your Own Text Editor in Rust*, the tutorial written by **[Philipp Flenker](https://philippflenker.com)**.
 
-**Download:** [`hecto-study-book.pdf`](hecto-study-book.pdf) (155 pages)
+**Download:** [`Hecto • Build Your Own Text Editor in Rust • by Philipp Flenker • With Bookmarks (Embedded Table of Contents) .pdf`](<Hecto • Build Your Own Text Editor in Rust • by Philipp Flenker • With Bookmarks (Embedded Table of Contents) .pdf>) (155 pages)
 
 ## What this is
 
